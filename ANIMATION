@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Minefrid6234</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    height: 100vh;
+    overflow: hidden;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: #050510;
+    font-family: Arial, sans-serif;
+}
+
+/* Фото на фоне */
+.background {
+    position: fixed;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    opacity: 0.85;
+    animation: angel 8s ease-in-out infinite alternate;
+}
+
+/* Затемнение */
+.overlay {
+    position: fixed;
+    inset: 0;
+    background: linear-gradient(
+        135deg,
+        rgba(0,0,20,0.35),
+        rgba(10,0,40,0.15),
+        rgba(0,0,20,0.4)
+    );
+}
+
+/* Надпись */
+h1 {
+    position: relative;
+    z-index: 2;
+    color: white;
+    font-size: clamp(35px, 8vw, 85px);
+    letter-spacing: 5px;
+    text-align: center;
+    text-shadow:
+        0 0 10px #00eaff,
+        0 0 25px #00eaff,
+        0 0 50px #0066ff;
+    animation: glow 2s infinite alternate;
+}
+
+/* Анимация фото */
+@keyframes angel {
+    from {
+        transform: scale(1);
+        filter: brightness(0.8);
+    }
+    to {
+        transform: scale(1.12);
+        filter: brightness(1.15);
+    }
+}
+
+/* Свечение текста */
+@keyframes glow {
+    from {
+        text-shadow:
+            0 0 10px #00eaff,
+            0 0 25px #00eaff;
+    }
+    to {
+        text-shadow:
+            0 0 20px #00eaff,
+            0 0 50px #0066ff,
+            0 0 80px #7b00ff;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<img src="photo/photo_2026-12-06_16-57-23.jpg" class="background" alt="Angel">
+
+<div class="overlay"></div>
+
+<h1>Minefrid6234</h1>
+
+</body>
+</html>
